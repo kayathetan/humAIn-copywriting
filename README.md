@@ -2,7 +2,7 @@
 
 **Copywriting for AI agents that doesn't read like AI.** Persuasion research graded by evidence strength, plus AI tells measured on 1,000+ real websites.
 
-Most "how to not sound like AI" advice bans em-dashes and buzzwords. We counted: established sites use em-dashes (47%) about as often as AI-built pages (51%), and use more adjective triads (74% vs 65%). What actually gives AI copy away is structure and voice: stock "How it works" sections, missing "we", unnamed things, counting in words, long headlines ending in full stops.
+Most "how to not sound like AI" advice bans em-dashes and buzzwords. I counted: established sites use em-dashes (47%) about as often as AI-built pages (51%), and use more adjective triads (74% vs 65%). What actually gives AI copy away is structure and voice: stock "How it works" sections, missing "we", unnamed things, counting in words, long headlines ending in full stops.
 
 This skill teaches your agent the difference, and keeps every claim true.
 
