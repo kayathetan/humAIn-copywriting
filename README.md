@@ -39,7 +39,7 @@ Works with Claude Code and any agent that supports `SKILL.md` skills.
 
 Workflows to write a page from scratch, de-slop a draft with a tell count, generate and test headlines, mine the exact words your customers use, and write launch emails and posts. Plus every data table split by builder and Claude accents, a graded psychology reference, before-and-after examples and Claude Code slash commands.
 
-Get it on Agensi: [Human Copy](https://agensi.io/skills/human-copy-copywriting-that-doesn-t-sound-like-ai)
+Get it on Agensi: [Human Copy](https://www.agensi.io/r/KAYA?to=/skills/human-copy-copywriting-that-doesn-t-sound-like-ai&utm_source=github)
 
 ## The data
 
