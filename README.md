@@ -1,39 +1,48 @@
 # Human Copy
 
-**Copywriting for AI agents that doesn't read like AI.** Persuasion research graded by evidence strength, plus AI tells measured on 1,000+ real websites.
+**Copy your readers believe a person wrote**
 
-Most "how to not sound like AI" advice bans em-dashes and buzzwords. I counted: established sites use em-dashes (47%) about as often as AI-built pages (51%), and use more adjective triads (74% vs 65%). What actually gives AI copy away is structure and voice: stock "How it works" sections, missing "we", unnamed things, counting in words, long headlines ending in full stops.
+Everyone says AI copy is easy to spot because of em-dashes and words like "seamless". I counted, across 177 pages from Lovable, v0 and Bolt, 60 Claude Code pages, 596 established sites and 39 pages archived in 2021, before LLMs wrote anything.
 
-This skill teaches your agent the difference, and keeps every claim true.
+Established sites use em-dashes about as often as AI pages (47% vs 51%). They use more "fast, simple and secure" lists (74% vs 65%). The usual advice is looking in the wrong place.
 
-## What's inside
+What actually gives AI pages away:
 
-- The ten rules, each tied to research or measured data
-- The top ten measured AI tells, and four popular myths
-- Guardrails: no invented numbers, testimonials or fake urgency
-- A final check to run before any copy ships
+| Tell | AI pages | Established sites |
+| --- | ---: | ---: |
+| A "How it works" section | 26% of builder pages, 45% of Claude Code pages | 10% |
+| "three" in the first 400 words | 57% of Claude Code pages | 6% |
+| Barely says "we" or "our" (under 5 per 1,000 words) | 52% | 25% |
+| No named customers, products or people | 31% | 14% |
+| "Ready to…?" closing button | 28% of builder pages | 14% |
 
-## Install in Claude Code
+This skill teaches your agent those differences, and the persuasion research behind why they matter. When people think an emotional message was written by AI, they recommend the brand less and stay less loyal (Kirk and Givi, 2025). Concrete words raise satisfaction and spending (Packard and Berger, 2021).
+
+It won't invent numbers, testimonials or urgency. If a fact is missing it writes `[NUMBER]` and asks you.
+
+## Try it
 
 ```bash
 mkdir -p ~/.claude/skills/human-copy
 cp SKILL.md ~/.claude/skills/human-copy/
 ```
 
-Then ask: "rewrite this landing page so it doesn't sound like AI" or "write a headline for my app".
+Then ask your agent:
 
-Works with any agent that supports `SKILL.md` skills.
+- "Rewrite my landing page so it doesn't sound like AI"
+- "Write a headline for my app from these customer reviews"
+- "Check this launch email for AI tells"
+
+Works with Claude Code and any agent that supports `SKILL.md` skills.
 
 ## Full Edition
 
-Five workflows (write, de-slop with a tell count, headline lab with a test plan, customer-language mining, emails and launch posts), the full data tables split by AI-builder and Claude accents, a graded psychology reference, before-and-after examples and Claude Code slash commands.
+Workflows to write a page from scratch, de-slop a draft with a tell count, generate and test headlines, mine the exact words your customers use, and write launch emails and posts. Plus every data table split by builder and Claude accents, a graded psychology reference, before-and-after examples and Claude Code slash commands.
 
 Get it on Agensi: AGENSI_LINK
 
-## Data
+## The data
 
-From the Slopcheck study, December 2026: 177 pages from Lovable, v0 and Bolt; 60 Claude Code pages from 15 briefs; 596 established sites from curated galleries; 39 pages archived in 2021. Rates describe how common a pattern is, not whether it converts.
+From my Slopcheck study, December 2026. Established sites come from curated galleries and are quality examples, not proven high-converters. The rates show how common a pattern is, not whether it converts.
 
-## Licence
-
-MIT
+Made by [Kaya Tan](https://kayatan.dev). MIT licence.
